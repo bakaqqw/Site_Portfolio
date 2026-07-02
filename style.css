@@ -1,0 +1,282 @@
+/* Общие стили */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f4f6f9;
+    color:#333;
+    line-height:1.6;
+}
+
+.container{
+    width:90%;
+    max-width:1000px;
+    margin:auto;
+}
+
+/* Навигация */
+
+.navbar{
+    background:#2c3e50;
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+.nav-content{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 0;
+}
+
+.logo{
+    color:white;
+    text-decoration:none;
+    font-size:24px;
+    font-weight:bold;
+}
+
+.nav-menu{
+    display:flex;
+    list-style:none;
+}
+
+.nav-menu li{
+    margin-left:20px;
+}
+
+.nav-menu a{
+    color:white;
+    text-decoration:none;
+}
+
+.nav-menu a:hover{
+    color:#4da3ff;
+}
+
+.menu-toggle{
+    display:none;
+}
+
+/* Секции */
+
+.section{
+    background:white;
+    margin:30px 0;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 4px 12px rgba(0,0,0,.08);
+}
+
+.section-title{
+    margin-bottom:20px;
+    color:#2c3e50;
+}
+
+/* Карточка студента */
+
+.student-card{
+    display:flex;
+    gap:25px;
+    align-items:center;
+    margin:30px 0;
+}
+
+.photo-frame{
+    width:150px;
+    height:190px;
+    border-radius:10px;
+    overflow:hidden;
+    border:2px solid #ddd;
+    background:#eee;
+}
+
+.photo-frame img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.photo-placeholder{
+    width:100%;
+    height:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:#777;
+}
+
+.student-info h3{
+    margin-bottom:10px;
+}
+
+.specialty,
+.group{
+    color:#666;
+}
+
+/* Компетенции */
+
+.competency-group{
+    margin-bottom:30px;
+}
+
+.competency-group h4{
+    margin-bottom:10px;
+}
+
+.competency-group ul,
+.info-block ul{
+    padding-left:20px;
+}
+
+/* Блоки */
+
+.content-card{
+    display:flex;
+    flex-direction:column;
+    gap:25px;
+}
+
+.info-block h3{
+    margin-bottom:10px;
+    color:#2c3e50;
+}
+
+/* Теги */
+
+.tags{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+}
+
+.tag{
+    background:#2c3e50;
+    color:white;
+    padding:6px 12px;
+    border-radius:20px;
+    font-size:14px;
+}
+
+/* Примечание */
+
+.note{
+    margin-top:15px;
+    padding:15px;
+    background:#eef5ff;
+    border-left:4px solid #4da3ff;
+}
+
+/* Раскрывающийся список */
+
+.work-details{
+    margin-top:15px;
+}
+
+.work-details summary{
+    cursor:pointer;
+    padding:10px;
+    background:#eee;
+    border-radius:6px;
+}
+
+.documents-list{
+    margin-top:10px;
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+.document-link{
+    text-decoration:none;
+    color:#2c3e50;
+    background:#f5f5f5;
+    padding:10px;
+    border-radius:6px;
+}
+
+.document-link:hover{
+    background:#dcecff;
+}
+
+/* Галерея */
+
+.preview-grid,
+.gallery-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+    gap:20px;
+    margin-top:20px;
+}
+
+.preview-placeholder,
+.gallery-placeholder{
+    height:130px;
+    background:#eee;
+    border-radius:8px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:10px;
+    color:#666;
+}
+
+/* Подвал */
+
+footer{
+    background:#2c3e50;
+    color:white;
+    text-align:center;
+    padding:25px;
+    margin-top:40px;
+}
+
+/* Адаптация */
+
+@media (max-width:768px){
+
+    .nav-menu{
+        display:none;
+    }
+
+    .menu-toggle{
+        display:block;
+        color:white;
+    }
+
+    .student-card{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .section{
+        padding:20px;
+    }
+
+}
+.info-block a{
+    display:inline-block;
+    margin-top:8px;
+    padding:10px 16px;
+    background:#2c3e50;
+    color:#fff;
+    text-decoration:none;
+    border-radius:8px;
+    transition:.3s;
+}
+
+.info-block a:hover{
+    background:#4da3ff;
+}
